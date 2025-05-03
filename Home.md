@@ -2,6 +2,8 @@
 
 Welcome to the **Sales Analysis** wiki! This space documents the roadmap, status, structure, and detailed guidance for the E‑Commerce Sales Insights Analysis project built in Power BI.
 
+![Untitled design (19)](https://github.com/user-attachments/assets/0472e381-804c-48db-93ce-3091cc9aacf2)
+
 ---
 
 ## 📌 Project Owner
@@ -16,6 +18,8 @@ The **Sales Analysis** dashboard leverages **Microsoft Power BI** to transform 
 - Spot trends and seasonality in sales and profits
 - Compare product and regional performance
 - Forecast future sales using predictive techniques
+
+![Untitled design (18)](https://github.com/user-attachments/assets/ea05b088-764f-4068-8cf5-b05cb910384b)
 
 ---
 
